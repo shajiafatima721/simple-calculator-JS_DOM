@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>simple calculator</title>
+</head>
+<body>
+    <h2>Enter any two values</h2>
+    <input id ="num1" type="number" placeholder="Enter first number">
+    <input id ="num2" type="number" placeholder="Enter second number">
+      <select  id="options">
+        <option value="" >select operator</option>
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+    </select>
+      <button onclick ="calculator()">get result</button>
+    <p id="result"></p>
+    <script>
+        function calculator(){
+            let num1 = document.getElementById("num1").value;
+            let num2 = document.getElementById("num2").value;
+            let op = document.getElementById("options").value;
+            if(op == "+"){
+                result = Number(num1)+ Number(num2);
+            }
+            else if(op == "-"){
+                result = Number(num1)- Number(num2);
+            }
+            else if(op == "*"){
+                result = Number(num1)*Number(num2);
+            }
+            else if(op == "/")[
+                result = Number(num1)/Number(num2)
+            ]
+            else{
+                result = "invalid operator";
+            }
+
+            document.getElementById("result").innerHTML = "result is " + result;
+
+
+        }
+
+    </script>
+
+    
+</body>
+</html>
